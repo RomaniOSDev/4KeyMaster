@@ -2,18 +2,27 @@
 //  AppDelegate.swift
 //  4KeyMaster
 //
-//  Created by Роман Главацкий on 14.02.2026.
+//  Created by Damon Earley on 14.02.2026.
 //
 
 import UIKit
+import AppsFlyerLib
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
-
+    var restrictRotation: UIInterfaceOrientationMask = .all
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+        OneSignalManager.shared.storeLaunchOptions(launchOptions)
+
+        AppsFlyerLib.shared().appsFlyerDevKey = "MAcMBhzTyJLFk3mA8TdoHh"
+        AppsFlyerLib.shared().appleAppID = "6759364637"
+        AppsFlyerLib.shared().delegate = self
+        AppsFlyerLib.shared().isDebug = false
+        AppsFlyerLib.shared().disableAdvertisingIdentifier = true
+        AppsFlyerLib.shared().start()
+
         return true
     }
 

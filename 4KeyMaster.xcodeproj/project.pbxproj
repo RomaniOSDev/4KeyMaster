@@ -3,39 +3,102 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		748B86842F46FE35003107D8 /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 748B86832F46FE35003107D8 /* OneSignalFramework */; };
+		748B86872F46FE48003107D8 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 748B86862F46FE48003107D8 /* AppsFlyerLib-Static */; };
+		748B88A42F4797D7003107D8 /* LicenseKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88762F4797D7003107D8 /* LicenseKey.swift */; };
+		748B88A52F4797D7003107D8 /* KeysStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88782F4797D7003107D8 /* KeysStorage.swift */; };
+		748B88A62F4797D7003107D8 /* ProductImageStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88792F4797D7003107D8 /* ProductImageStorage.swift */; };
+		748B88A72F4797D7003107D8 /* AddKeyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B887B2F4797D7003107D8 /* AddKeyViewModel.swift */; };
+		748B88A82F4797D7003107D8 /* AddProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B887C2F4797D7003107D8 /* AddProductViewModel.swift */; };
+		748B88A92F4797D7003107D8 /* KeyStatsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B887D2F4797D7003107D8 /* KeyStatsViewModel.swift */; };
+		748B88AA2F4797D7003107D8 /* KeyVaultViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B887E2F4797D7003107D8 /* KeyVaultViewModel.swift */; };
+		748B88AB2F4797D7003107D8 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88802F4797D7003107D8 /* Extensions.swift */; };
+		748B88AC2F4797D7003107D8 /* OneSignalIDChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88812F4797D7003107D8 /* OneSignalIDChecker.swift */; };
+		748B88AD2F4797D7003107D8 /* OneSignalManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88822F4797D7003107D8 /* OneSignalManager.swift */; };
+		748B88AE2F4797D7003107D8 /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88832F4797D7003107D8 /* PersistenceManager.swift */; };
+		748B88AF2F4797D7003107D8 /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88842F4797D7003107D8 /* PrivacyWebView.swift */; };
+		748B88B02F4797D7003107D8 /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88852F4797D7003107D8 /* SaveService.swift */; };
+		748B88B12F4797D7003107D8 /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88862F4797D7003107D8 /* StartMainView.swift */; };
+		748B88B22F4797D7003107D8 /* AddKeyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88882F4797D7003107D8 /* AddKeyView.swift */; };
+		748B88B32F4797D7003107D8 /* AddProductView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88892F4797D7003107D8 /* AddProductView.swift */; };
+		748B88B42F4797D7003107D8 /* ExpiringSoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888A2F4797D7003107D8 /* ExpiringSoonView.swift */; };
+		748B88B52F4797D7003107D8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888B2F4797D7003107D8 /* HomeView.swift */; };
+		748B88B62F4797D7003107D8 /* KeyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888C2F4797D7003107D8 /* KeyDetailView.swift */; };
+		748B88B72F4797D7003107D8 /* KeyQRView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888D2F4797D7003107D8 /* KeyQRView.swift */; };
+		748B88B82F4797D7003107D8 /* KeyStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888E2F4797D7003107D8 /* KeyStatsView.swift */; };
+		748B88B92F4797D7003107D8 /* KeyVaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B888F2F4797D7003107D8 /* KeyVaultView.swift */; };
+		748B88BA2F4797D7003107D8 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88902F4797D7003107D8 /* OnboardingView.swift */; };
+		748B88BB2F4797D7003107D8 /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88912F4797D7003107D8 /* ProductDetailView.swift */; };
+		748B88BC2F4797D7003107D8 /* ProductImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88922F4797D7003107D8 /* ProductImageView.swift */; };
+		748B88BD2F4797D7003107D8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88932F4797D7003107D8 /* SettingsView.swift */; };
+		748B88BE2F4797D7003107D8 /* ToastModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88942F4797D7003107D8 /* ToastModifier.swift */; };
+		748B88BF2F4797D7003107D8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88972F4797D7003107D8 /* AppDelegate.swift */; };
+		748B88C02F4797D7003107D8 /* Color+KeyMaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88992F4797D7003107D8 /* Color+KeyMaster.swift */; };
+		748B88C12F4797D7003107D8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B889A2F4797D7003107D8 /* ContentView.swift */; };
+		748B88C22F4797D7003107D8 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88A02F4797D7003107D8 /* RootView.swift */; };
+		748B88C32F4797D7003107D8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88A12F4797D7003107D8 /* SceneDelegate.swift */; };
+		748B88C42F4797D7003107D8 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B88A22F4797D7003107D8 /* ViewController.swift */; };
+		748B88C52F4797D7003107D8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 748B88982F4797D7003107D8 /* Assets.xcassets */; };
+		748B88C72F4797D7003107D8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 748B889D2F4797D7003107D8 /* LaunchScreen.storyboard */; };
+		748B88C82F4797D7003107D8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 748B889F2F4797D7003107D8 /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		74104CA72F40B43E00D5181F /* 4KeyMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 4KeyMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		748B88762F4797D7003107D8 /* LicenseKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseKey.swift; sourceTree = "<group>"; };
+		748B88782F4797D7003107D8 /* KeysStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeysStorage.swift; sourceTree = "<group>"; };
+		748B88792F4797D7003107D8 /* ProductImageStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductImageStorage.swift; sourceTree = "<group>"; };
+		748B887B2F4797D7003107D8 /* AddKeyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddKeyViewModel.swift; sourceTree = "<group>"; };
+		748B887C2F4797D7003107D8 /* AddProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProductViewModel.swift; sourceTree = "<group>"; };
+		748B887D2F4797D7003107D8 /* KeyStatsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyStatsViewModel.swift; sourceTree = "<group>"; };
+		748B887E2F4797D7003107D8 /* KeyVaultViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultViewModel.swift; sourceTree = "<group>"; };
+		748B88802F4797D7003107D8 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		748B88812F4797D7003107D8 /* OneSignalIDChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSignalIDChecker.swift; sourceTree = "<group>"; };
+		748B88822F4797D7003107D8 /* OneSignalManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSignalManager.swift; sourceTree = "<group>"; };
+		748B88832F4797D7003107D8 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		748B88842F4797D7003107D8 /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		748B88852F4797D7003107D8 /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		748B88862F4797D7003107D8 /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
+		748B88882F4797D7003107D8 /* AddKeyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddKeyView.swift; sourceTree = "<group>"; };
+		748B88892F4797D7003107D8 /* AddProductView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProductView.swift; sourceTree = "<group>"; };
+		748B888A2F4797D7003107D8 /* ExpiringSoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpiringSoonView.swift; sourceTree = "<group>"; };
+		748B888B2F4797D7003107D8 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		748B888C2F4797D7003107D8 /* KeyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyDetailView.swift; sourceTree = "<group>"; };
+		748B888D2F4797D7003107D8 /* KeyQRView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyQRView.swift; sourceTree = "<group>"; };
+		748B888E2F4797D7003107D8 /* KeyStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyStatsView.swift; sourceTree = "<group>"; };
+		748B888F2F4797D7003107D8 /* KeyVaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultView.swift; sourceTree = "<group>"; };
+		748B88902F4797D7003107D8 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		748B88912F4797D7003107D8 /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		748B88922F4797D7003107D8 /* ProductImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductImageView.swift; sourceTree = "<group>"; };
+		748B88932F4797D7003107D8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		748B88942F4797D7003107D8 /* ToastModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastModifier.swift; sourceTree = "<group>"; };
+		748B88962F4797D7003107D8 /* 4KeyMaster.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = 4KeyMaster.entitlements; sourceTree = "<group>"; };
+		748B88972F4797D7003107D8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		748B88982F4797D7003107D8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		748B88992F4797D7003107D8 /* Color+KeyMaster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+KeyMaster.swift"; sourceTree = "<group>"; };
+		748B889A2F4797D7003107D8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		748B889B2F4797D7003107D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		748B889C2F4797D7003107D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		748B889E2F4797D7003107D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		748B88A02F4797D7003107D8 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		748B88A12F4797D7003107D8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		748B88A22F4797D7003107D8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		7B66CE002016DB36C0A3AB0A /* Pods-4KeyMaster.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4KeyMaster.debug.xcconfig"; path = "Target Support Files/Pods-4KeyMaster/Pods-4KeyMaster.debug.xcconfig"; sourceTree = "<group>"; };
+		A4C006981BF05323918BA7AA /* Pods_4KeyMaster.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_4KeyMaster.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1666B164C1E2256BC2E4672 /* Pods-4KeyMaster.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4KeyMaster.release.xcconfig"; path = "Target Support Files/Pods-4KeyMaster/Pods-4KeyMaster.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		74104CB92F40B43F00D5181F /* Exceptions for "4KeyMaster" folder in "4KeyMaster" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 74104CA62F40B43E00D5181F /* 4KeyMaster */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		74104CA92F40B43E00D5181F /* 4KeyMaster */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				74104CB92F40B43F00D5181F /* Exceptions for "4KeyMaster" folder in "4KeyMaster" target */,
-			);
-			path = 4KeyMaster;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		74104CA42F40B43E00D5181F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				748B86842F46FE35003107D8 /* OneSignalFramework in Frameworks */,
+				748B86872F46FE48003107D8 /* AppsFlyerLib-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,8 +108,10 @@
 		74104C9E2F40B43E00D5181F = {
 			isa = PBXGroup;
 			children = (
-				74104CA92F40B43E00D5181F /* 4KeyMaster */,
+				748B88A32F4797D7003107D8 /* 4KeyMaster */,
 				74104CA82F40B43E00D5181F /* Products */,
+				9595248D8E8289E30B51273A /* Pods */,
+				C14DB612724770C5BEA1523C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +123,108 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		748B88772F4797D7003107D8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				748B88762F4797D7003107D8 /* LicenseKey.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		748B887A2F4797D7003107D8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				748B88782F4797D7003107D8 /* KeysStorage.swift */,
+				748B88792F4797D7003107D8 /* ProductImageStorage.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		748B887F2F4797D7003107D8 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				748B887B2F4797D7003107D8 /* AddKeyViewModel.swift */,
+				748B887C2F4797D7003107D8 /* AddProductViewModel.swift */,
+				748B887D2F4797D7003107D8 /* KeyStatsViewModel.swift */,
+				748B887E2F4797D7003107D8 /* KeyVaultViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		748B88872F4797D7003107D8 /* StartSetuping */ = {
+			isa = PBXGroup;
+			children = (
+				748B88802F4797D7003107D8 /* Extensions.swift */,
+				748B88812F4797D7003107D8 /* OneSignalIDChecker.swift */,
+				748B88822F4797D7003107D8 /* OneSignalManager.swift */,
+				748B88832F4797D7003107D8 /* PersistenceManager.swift */,
+				748B88842F4797D7003107D8 /* PrivacyWebView.swift */,
+				748B88852F4797D7003107D8 /* SaveService.swift */,
+				748B88862F4797D7003107D8 /* StartMainView.swift */,
+			);
+			path = StartSetuping;
+			sourceTree = "<group>";
+		};
+		748B88952F4797D7003107D8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				748B88872F4797D7003107D8 /* StartSetuping */,
+				748B88882F4797D7003107D8 /* AddKeyView.swift */,
+				748B88892F4797D7003107D8 /* AddProductView.swift */,
+				748B888A2F4797D7003107D8 /* ExpiringSoonView.swift */,
+				748B888B2F4797D7003107D8 /* HomeView.swift */,
+				748B888C2F4797D7003107D8 /* KeyDetailView.swift */,
+				748B888D2F4797D7003107D8 /* KeyQRView.swift */,
+				748B888E2F4797D7003107D8 /* KeyStatsView.swift */,
+				748B888F2F4797D7003107D8 /* KeyVaultView.swift */,
+				748B88902F4797D7003107D8 /* OnboardingView.swift */,
+				748B88912F4797D7003107D8 /* ProductDetailView.swift */,
+				748B88922F4797D7003107D8 /* ProductImageView.swift */,
+				748B88932F4797D7003107D8 /* SettingsView.swift */,
+				748B88942F4797D7003107D8 /* ToastModifier.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		748B88A32F4797D7003107D8 /* 4KeyMaster */ = {
+			isa = PBXGroup;
+			children = (
+				748B88772F4797D7003107D8 /* Models */,
+				748B887A2F4797D7003107D8 /* Services */,
+				748B887F2F4797D7003107D8 /* ViewModels */,
+				748B88952F4797D7003107D8 /* Views */,
+				748B88962F4797D7003107D8 /* 4KeyMaster.entitlements */,
+				748B88972F4797D7003107D8 /* AppDelegate.swift */,
+				748B88982F4797D7003107D8 /* Assets.xcassets */,
+				748B88992F4797D7003107D8 /* Color+KeyMaster.swift */,
+				748B889A2F4797D7003107D8 /* ContentView.swift */,
+				748B889B2F4797D7003107D8 /* Info.plist */,
+				748B889D2F4797D7003107D8 /* LaunchScreen.storyboard */,
+				748B889F2F4797D7003107D8 /* Main.storyboard */,
+				748B88A02F4797D7003107D8 /* RootView.swift */,
+				748B88A12F4797D7003107D8 /* SceneDelegate.swift */,
+				748B88A22F4797D7003107D8 /* ViewController.swift */,
+			);
+			path = 4KeyMaster;
+			sourceTree = "<group>";
+		};
+		9595248D8E8289E30B51273A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7B66CE002016DB36C0A3AB0A /* Pods-4KeyMaster.debug.xcconfig */,
+				D1666B164C1E2256BC2E4672 /* Pods-4KeyMaster.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C14DB612724770C5BEA1523C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A4C006981BF05323918BA7AA /* Pods_4KeyMaster.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +232,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 74104CBA2F40B43F00D5181F /* Build configuration list for PBXNativeTarget "4KeyMaster" */;
 			buildPhases = (
+				430962B63053CC1FED6DFD41 /* [CP] Check Pods Manifest.lock */,
 				74104CA32F40B43E00D5181F /* Sources */,
 				74104CA42F40B43E00D5181F /* Frameworks */,
 				74104CA52F40B43E00D5181F /* Resources */,
@@ -73,12 +241,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				74104CA92F40B43E00D5181F /* 4KeyMaster */,
-			);
 			name = 4KeyMaster;
-			packageProductDependencies = (
-			);
 			productName = 4KeyMaster;
 			productReference = 74104CA72F40B43E00D5181F /* 4KeyMaster.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +262,7 @@
 				};
 			};
 			buildConfigurationList = 74104CA22F40B43E00D5181F /* Build configuration list for PBXProject "4KeyMaster" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +270,10 @@
 				Base,
 			);
 			mainGroup = 74104C9E2F40B43E00D5181F;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			packageReferences = (
+				748B86822F46FE35003107D8 /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */,
+				748B86852F46FE48003107D8 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
 			productRefGroup = 74104CA82F40B43E00D5181F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,81 +288,179 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				748B88C52F4797D7003107D8 /* Assets.xcassets in Resources */,
+				748B88C72F4797D7003107D8 /* LaunchScreen.storyboard in Resources */,
+				748B88C82F4797D7003107D8 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		430962B63053CC1FED6DFD41 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-4KeyMaster-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		74104CA32F40B43E00D5181F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				748B88A42F4797D7003107D8 /* LicenseKey.swift in Sources */,
+				748B88A52F4797D7003107D8 /* KeysStorage.swift in Sources */,
+				748B88A62F4797D7003107D8 /* ProductImageStorage.swift in Sources */,
+				748B88A72F4797D7003107D8 /* AddKeyViewModel.swift in Sources */,
+				748B88A82F4797D7003107D8 /* AddProductViewModel.swift in Sources */,
+				748B88A92F4797D7003107D8 /* KeyStatsViewModel.swift in Sources */,
+				748B88AA2F4797D7003107D8 /* KeyVaultViewModel.swift in Sources */,
+				748B88AB2F4797D7003107D8 /* Extensions.swift in Sources */,
+				748B88AC2F4797D7003107D8 /* OneSignalIDChecker.swift in Sources */,
+				748B88AD2F4797D7003107D8 /* OneSignalManager.swift in Sources */,
+				748B88AE2F4797D7003107D8 /* PersistenceManager.swift in Sources */,
+				748B88AF2F4797D7003107D8 /* PrivacyWebView.swift in Sources */,
+				748B88B02F4797D7003107D8 /* SaveService.swift in Sources */,
+				748B88B12F4797D7003107D8 /* StartMainView.swift in Sources */,
+				748B88B22F4797D7003107D8 /* AddKeyView.swift in Sources */,
+				748B88B32F4797D7003107D8 /* AddProductView.swift in Sources */,
+				748B88B42F4797D7003107D8 /* ExpiringSoonView.swift in Sources */,
+				748B88B52F4797D7003107D8 /* HomeView.swift in Sources */,
+				748B88B62F4797D7003107D8 /* KeyDetailView.swift in Sources */,
+				748B88B72F4797D7003107D8 /* KeyQRView.swift in Sources */,
+				748B88B82F4797D7003107D8 /* KeyStatsView.swift in Sources */,
+				748B88B92F4797D7003107D8 /* KeyVaultView.swift in Sources */,
+				748B88BA2F4797D7003107D8 /* OnboardingView.swift in Sources */,
+				748B88BB2F4797D7003107D8 /* ProductDetailView.swift in Sources */,
+				748B88BC2F4797D7003107D8 /* ProductImageView.swift in Sources */,
+				748B88BD2F4797D7003107D8 /* SettingsView.swift in Sources */,
+				748B88BE2F4797D7003107D8 /* ToastModifier.swift in Sources */,
+				748B88BF2F4797D7003107D8 /* AppDelegate.swift in Sources */,
+				748B88C02F4797D7003107D8 /* Color+KeyMaster.swift in Sources */,
+				748B88C12F4797D7003107D8 /* ContentView.swift in Sources */,
+				748B88C22F4797D7003107D8 /* RootView.swift in Sources */,
+				748B88C32F4797D7003107D8 /* SceneDelegate.swift in Sources */,
+				748B88C42F4797D7003107D8 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		748B889D2F4797D7003107D8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				748B889C2F4797D7003107D8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		748B889F2F4797D7003107D8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				748B889E2F4797D7003107D8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		74104CBB2F40B43F00D5181F /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7B66CE002016DB36C0A3AB0A /* Pods-4KeyMaster.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 4KeyMaster/4KeyMaster.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 4KeyMaster/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Imapact Velocity";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-KeyMaster";
+				PRODUCT_BUNDLE_IDENTIFIER = com.impact34velocity.pre44;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		74104CBC2F40B43F00D5181F /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1666B164C1E2256BC2E4672 /* Pods-4KeyMaster.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 4KeyMaster/4KeyMaster.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 4KeyMaster/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Imapact Velocity";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-KeyMaster";
+				PRODUCT_BUNDLE_IDENTIFIER = com.impact34velocity.pre44;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -341,6 +605,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		748B86822F46FE35003107D8 /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-XCFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.4.1;
+			};
+		};
+		748B86852F46FE48003107D8 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.8;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		748B86832F46FE35003107D8 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 748B86822F46FE35003107D8 /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalFramework;
+		};
+		748B86862F46FE48003107D8 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 748B86852F46FE48003107D8 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 74104C9F2F40B43E00D5181F /* Project object */;
 }

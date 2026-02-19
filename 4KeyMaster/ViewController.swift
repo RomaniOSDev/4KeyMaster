@@ -2,7 +2,7 @@
 //  ViewController.swift
 //  4KeyMaster
 //
-//  Created by Роман Главацкий on 14.02.2026.
+//  Created by Damon Earley on 14.02.2026.
 //
 
 import UIKit

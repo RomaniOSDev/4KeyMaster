@@ -2,10 +2,11 @@
 //  SceneDelegate.swift
 //  4KeyMaster
 //
-//  Created by Роман Главацкий on 14.02.2026.
+//  Created by Damon Earley on 14.02.2026.
 //
 
 import UIKit
+import SwiftUI
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
@@ -13,12 +14,43 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
-        // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
-        // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
-        // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
-        guard let _ = (scene as? UIWindowScene) else { return }
+        guard let windowScene = (scene as? UIWindowScene) else { return }
+        let window = UIWindow(windowScene: windowScene)
+        self.window = window
+
+        window.rootViewController = makeInitialViewController()
+        window.makeKeyAndVisible()
     }
 
+    private func makeInitialViewController() -> UIViewController {
+        let persistence = PersistenceManager.shared
+        
+        if persistence.hasShownContentView {
+            print("📱 ContentView был показан ранее, показываем ContentView")
+            return UIHostingController(rootView: ContentView())
+        }
+
+        if let savedUrlString = persistence.savedUrl,
+           !savedUrlString.isEmpty,
+           URL(string: savedUrlString) != nil {
+            print("🌐 Restoring saved URL:", savedUrlString)
+            let webViewContainer = PrivacyWebView(
+                urlString: savedUrlString,
+                onFailure: {
+                    print("❌ Saved URL недоступен, показываем ContentView")
+                    persistence.hasShownContentView = true
+                },
+                onSuccess: {
+                    print("✅ Saved URL успешно загружен")
+                }
+            )
+            return UIHostingController(rootView: webViewContainer)
+        }
+
+        print("first lunch")
+        return StartMainView()
+    }
+    
     func sceneDidDisconnect(_ scene: UIScene) {
         // Called as the scene is being released by the system.
         // This occurs shortly after the scene enters the background, or when its session is discarded.

@@ -1,0 +1,24 @@
+{
+  "originHash" : "10c74f8674c939a856f7ee74129b9771bba444724f6cff9da2c3872295212fdf",
+  "pins" : [
+    {
+      "identity" : "appsflyerframework-static",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static",
+      "state" : {
+        "revision" : "23cebcf2889585a2686ccfcfce988c266c7f364a",
+        "version" : "6.17.8"
+      }
+    },
+    {
+      "identity" : "onesignal-xcframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OneSignal/OneSignal-XCFramework",
+      "state" : {
+        "revision" : "92e2a523ec33861578995b02cdccc189630c2fe4",
+        "version" : "5.4.1"
+      }
+    }
+  ],
+  "version" : 3
+}
